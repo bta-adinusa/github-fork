@@ -1,2 +1,2 @@
 # github-fork
-Hello, i'm username_adinusa. This is readme from upstream repository
+Hello, i'm uhammad17. This is readme from fork repository
